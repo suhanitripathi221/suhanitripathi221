@@ -39,3 +39,12 @@ I'm a passionate Artificial Intelligence and Machine Learning student interested
 
 - **GitHub:** [My GitHub Profile](https://github.com/suhanitripathi221)
 - **LeetCode:** [My LeetCode Profile](https://leetcode.com/u/suhanitripathi221/)
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=suhanitripathi221&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=suhanitripathi221&layout=compact&theme=tokyonight)
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=suhanitripathi221&theme=tokyonight)
