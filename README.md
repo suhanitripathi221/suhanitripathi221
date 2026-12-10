@@ -25,4 +25,7 @@ I'm a passionate Artificial Intelligence and Machine Learning student interested
 
 ### 📫 Connect With Me
 
-- GitHub: https://github.com/suhanitripathi221
+### 📫 Connect With Me
+
+- **GitHub:** [My GitHub Profile](https://github.com/suhanitripathi221)
+- **LeetCode:** [My LeetCode Profile](https://leetcode.com/u/suhanitripathi221/)
