@@ -10,8 +10,6 @@ I'm a passionate Artificial Intelligence and Machine Learning student interested
 - 📊 Practicing Data Analytics
 - 🚀 Building real-world projects
 
-### 🛠️ Technical Skills
-
 ## 🛠️ Technical Skills
 
 ### Programming Language
@@ -27,23 +25,17 @@ I'm a passionate Artificial Intelligence and Machine Learning student interested
 ### Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-### 🚀 Projects
+
+## 🚀 Projects
 
 - AirSense Analytics
 - TCS NQT Batch Management System
 - Inventory Replenishment Advisory Agent
 
-### 📫 Connect With Me
-
-### 📫 Connect With Me
+## 📫 Connect With Me
 
 - **GitHub:** [My GitHub Profile](https://github.com/suhanitripathi221)
 - **LeetCode:** [My LeetCode Profile](https://leetcode.com/u/suhanitripathi221/)
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=suhanitripathi221&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=suhanitripathi221&layout=compact&theme=tokyonight)
 
 ## 🔥 GitHub Streak
 
