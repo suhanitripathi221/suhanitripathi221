@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Suhani Tripathi 👋
 
-<!--
-**suhanitripathi221/suhanitripathi221** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech AI & ML Student | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm a passionate Artificial Intelligence and Machine Learning student interested in Data Analytics, Python programming, and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Pursuing B.Tech in Artificial Intelligence & Machine Learning
+- 💻 Solved 500+ problems on LeetCode
+- 🐍 Working with Python
+- 📊 Practicing Data Analytics
+- 🚀 Building real-world projects
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python
+- **Libraries:** NumPy, Pandas
+- **Database:** MySQL
+- **Core Concepts:** Data Structures & Algorithms, Problem Solving
+
+### 🚀 Projects
+
+- AirSense Analytics
+- TCS NQT Batch Management System
+- Inventory Replenishment Advisory Agent
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/suhanitripathi221
